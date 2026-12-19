@@ -408,3 +408,11 @@ pnpm run test       # nx run-many -t test --all
 ```
 
 Package layout and OpenSpec/conventions for larger changes are described in **`docs/project.md`** and **`AGENTS.md`**.
+
+---
+
+## License
+
+The code is released under the [MIT License](LICENSE).
+
+The trained model in `examples/tinystories/` was trained on the [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) dataset, which is published under CDLA-Sharing-1.0.

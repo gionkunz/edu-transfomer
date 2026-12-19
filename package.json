@@ -2,6 +2,7 @@
   "name": "llm-transformer-diy",
   "private": true,
   "description": "Educational transformer stack (TypeScript, WebGPU WGSL, autograd) — monorepo root",
+  "license": "MIT",
   "engines": {
     "node": ">=20.18.0"
   },

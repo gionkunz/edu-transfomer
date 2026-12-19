@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "`llm` CLI — tokenizer, train, generate, chat, inspect",
+  "license": "MIT",
   "main": "./main.js",
   "types": "./main.d.ts",
   "bin": {
